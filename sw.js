@@ -1,5 +1,5 @@
 
-const CACHE = 'face-1uqs373', LIST = ["./","manifest.webmanifest","icon-192.png","icon-512.png","assets/index-DP1cynRh.js","assets/web-BahAWnZo.js","assets/web-DaNJgnWr.js","assets/web-r_zs_mkO.js","assets/web-xpms8u5h.js","assets/index-DV3QOhh-.css"]
+const CACHE = 'face-12fzldl', LIST = ["./","manifest.webmanifest","icon-192.png","icon-512.png","assets/index-CWhuCNPC.js","assets/web-CZg95KJZ.js","assets/web-CqzgmfRl.js","assets/web-D-ZIGXNS.js","assets/web-uouO3fYn.js","assets/index-DV3QOhh-.css"]
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(LIST.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())))
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('face-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())))
 self.addEventListener('message', (e) => { if (Array.isArray(e.data)) e.waitUntil(caches.open(CACHE).then((c) => Promise.allSettled(e.data.filter((u) => new URL(u).origin === location.origin).map((u) => c.add(u))))) })
