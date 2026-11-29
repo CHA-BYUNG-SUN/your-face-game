@@ -1,0 +1,18 @@
+{
+  "name": "응~이게 니얼굴~",
+  "short_name": "니얼굴",
+  "description": "스톱! 하면 정해지는 엉뚱한 얼굴 뽑기",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffefa",
+  "theme_color": "#ffe066",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
