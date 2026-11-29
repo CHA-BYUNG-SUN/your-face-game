@@ -1,5 +1,5 @@
 
-const CACHE = 'face-4530tk', LIST = ["./","manifest.webmanifest","icon-192.png","icon-512.png","assets/index-CaNc2ztU.js","assets/index-bjyznKRy.css"]
+const CACHE = 'face-1rc3rjw', LIST = ["./","manifest.webmanifest","icon-192.png","icon-512.png","assets/index-TK-6hGGO.js","assets/web-74kzaPaC.js","assets/web-BWUhBSfP.js","assets/web-DJT3-FPT.js","assets/index-BKO0wSPd.css"]
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(LIST.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())))
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('face-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())))
 self.addEventListener('message', (e) => { if (Array.isArray(e.data)) e.waitUntil(caches.open(CACHE).then((c) => Promise.allSettled(e.data.filter((u) => new URL(u).origin === location.origin).map((u) => c.add(u))))) })
